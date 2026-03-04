@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.printf("Nhập số a%n");
+        double a = sc.nextDouble();
+        System.out.printf("Nhập số b%n");
+        double b = sc.nextDouble();
+        System.out.printf("Nhập số c%n");
+        double c = sc.nextDouble();
+        System.out.printf("Nhập số d%n");
+        double d = sc.nextDouble();
+
+        double tongPhan1 = (a*d+b*c);
+        double tongPhan2 = (b*d);
+
+        System.out.printf("kết quả =%s / %s",tongPhan1,tongPhan2);
+
+    }
+}
